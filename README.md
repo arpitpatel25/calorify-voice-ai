@@ -4,7 +4,7 @@ The backend behind **Calorify**, a voice-first health and fitness tracker. You t
 
 The hard part wasn't the AI model. It was the **real-time loop around it**: turn detection on an always-on mic, latency, interruptions, other people's voices, and noisy audio. This repo is that loop.
 
-> This is a cleaned public copy of a private repository, shared so the code can be reviewed. The commit history was reset and credentials and infrastructure details were removed. Calorify never reached a public launch, so this is a real system that was built, deployed to dev and tested on devices, not a production service with users. Happy to walk through the full private codebase live.
+> This is a cleaned public copy of a private repository, shared so the code can be reviewed. The commit history was reset and credentials and infrastructure details were removed. Calorify v1 (photo-based calorie tracking) launched publicly. This voice system was its v2: built, deployed to dev and tested on real devices, but it never reached a public launch. Happy to walk through the full private codebase live.
 
 ---
 
