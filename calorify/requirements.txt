@@ -1,0 +1,47 @@
+# CalorifyAI V2 Modular Backend - Base Dependencies
+# ==================================================
+# Pinned versions matching tested V1 + Voice AI dependencies.
+#
+# SCOPE: installed on BOTH Lambda (HTTP API) and EC2 (voice WebSocket).
+# Must stay lean — keep Lambda cold-start + deploy artifact small.
+# Voice-pipeline-only / ML deps live in requirements-ec2.txt.
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+mangum==0.19.0
+python-multipart==0.0.20
+
+# Data validation & settings
+pydantic==2.9.0
+pydantic-core==2.23.2
+pydantic-settings==2.6.1
+email-validator>=2.0.0,<3.0.0
+
+# Database
+pymongo==4.6.3
+
+# Auth
+firebase-admin==6.2.0
+
+# AWS
+boto3==1.35.14
+botocore==1.35.14
+s3transfer==0.10.2
+
+# LLM Providers
+openai==2.13.0
+groq>=0.4.0
+cerebras-cloud-sdk>=1.67.0
+
+# Utilities
+python-dotenv==1.0.1
+typing_extensions==4.12.2
+python-dateutil==2.9.0.post0
+Pillow==10.2.0
+requests==2.32.3
+requests-toolbelt==1.0.0
+annotated-types==0.7.0
+simplejson==3.19.3
+six==1.16.0
+pytz

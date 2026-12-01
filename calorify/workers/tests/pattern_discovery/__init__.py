@@ -1,0 +1,1 @@
+"""Pattern Discovery pipeline tests."""
